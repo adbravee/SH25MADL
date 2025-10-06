@@ -1,0 +1,4 @@
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.0.0
